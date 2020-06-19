@@ -32,3 +32,7 @@ by Martin Fowler, with Dave Rice, Matthew Foemmel, Edward Hieatt, Robert Mee, an
 ** Rest API **
 
 ###   Definições básicas e vantagens
+
+** Migrattions **
+
+###   Definições básicas e vantagens
