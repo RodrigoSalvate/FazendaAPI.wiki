@@ -7,9 +7,9 @@ Bem vindo a FazendaAPI wiki!
 
 # -- Padrões, Framework e tecnologias utilizadas.  -- 
 
---** UnityOfWork, em tradução livre, Unidade de Trabalho**
+** UnityOfWork, em tradução livre, Unidade de Trabalho**
 
- - Definições basicas e vantagens
+###   Definições basicas e vantagens
  - Referência : https://martinfowler.com/eaaCatalog/unitOfWork.html
  - Para um estudo completo : Patterns of Enterprise Application Architecture
 by Martin Fowler, with Dave Rice, Matthew Foemmel, Edward Hieatt, Robert Mee, and Randy Stafford
