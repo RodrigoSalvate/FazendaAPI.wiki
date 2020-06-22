@@ -3,7 +3,7 @@ Bem vindo a FazendaAPI wiki!
 
 -- Idealizado como uma forma de prover uma ferramenta customizada para o controle dos animais em uma fazenda e estudar as tecnologias e estratégias de negócio que envolvem o projeto.
 
--- Abaixo cito as definições básicas do padrões, framework e tecnologias utilizadas como forma de fixação, aprendizado e documentação. 
+-- Abaixo cito as definições básicas do padrões, Framework e tecnologias utilizadas como forma de fixação, aprendizado e documentação. 
 
 # -- Padrões, Framework e tecnologias utilizadas.  -- 
 
@@ -22,7 +22,7 @@ Bem vindo a FazendaAPI wiki!
 
   - Encapsula o conjunto de objetos persistidos em um banco de dados e as operações realizadas sobre eles.
   - Permite realizar a persistência dos objetos e separar a lógica de acesso a dados na camada de domínio. Esse comportamento entrega um desacoplamento da camada de Domínio da camada de acesso a dados.
-  - Sua implementação consiste em gerar uma inteface de repositório para cada entidade do domínio e defirnir lógica que deverá existir nas classes que as implementam.
+  - Sua implementação consiste em gerar uma interface de repositório para cada entidade do domínio e definir lógica que deverá existir nas classes que as implementam.
   - Amplamente utilizada com recurso de generalização. Isso faz com que seja possível criar uma única interface com a lógica de acesso a dados que deverá ser implementada. As classes podem implementar essa interface de forma especializada, passando o tipo (neste caso, qual entidade será especializada) para a interface. Uma outra abordagem é generalizar também a classe de implementação, fazendo com que a lógica base de acesso a dados seja implementada uma única vez.
  
 
