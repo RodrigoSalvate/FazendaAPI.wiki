@@ -3,11 +3,7 @@ Bem vindo a FazendaAPI wiki!
 
 -- Idealizado como uma forma de prover uma ferramenta customizada para o controle dos animais em uma fazenda e estudar as tecnologias e estratégias de negócio que envolvem o projeto.
 
--- Abaixo cito as definições básicas do padrões, framework e tecnologias utilizadas como forma de fixação, aprendizado e documentação.
-
- - Referência : https://martinfowler.com/eaaCatalog/unitOfWork.html
- - Para um estudo completo : Patterns of Enterprise Application Architecture
-by Martin Fowler, with Dave Rice, Matthew Foemmel, Edward Hieatt, Robert Mee, and Randy Stafford
+-- Abaixo cito as definições básicas do padrões, framework e tecnologias utilizadas como forma de fixação, aprendizado e documentação. 
 
 # -- Padrões, Framework e tecnologias utilizadas.  -- 
 
@@ -30,7 +26,14 @@ by Martin Fowler, with Dave Rice, Matthew Foemmel, Edward Hieatt, Robert Mee, an
   - Amplamente utilizada com recurso de generalização. Isso faz com que seja possível criar uma única interface com a lógica de acesso a dados que deverá ser implementada. As classes podem implementar essa interface de forma especializada, passando o tipo (neste caso, qual entidade será especializada) para a interface. Uma outra abordagem é generalizar também a classe de implementação, fazendo com que a lógica base de acesso a dados seja implementada uma única vez.
  
 
-** AutoMapper, em tradução livre, Mapeamento automático**
+## AutoMapper, em tradução livre, Mapeamento automático
+
+###   Definições básicas e vantagens
+
+  - Biblioteca simples e funcional utilizada para facilitar e evitar a repetição da codificação de mapeamento de um objeto para o outro. Usado neste projeto para mapear um Objeto de Transferência de Dados (DTO - Data transfer Object) em uma entidade de domínio.
+ - Sua funcionalidade não se limita à isso, diversas formas de mapeamento objeto - objeto podem ser realizadas e/ou customizadas. Incluindo a customização de mapeamento de propriedades entre os objetos.
+
+## Objeto de transferência de Dados (DTO - Data transfer Object)
 
 ###   Definições básicas e vantagens
 
@@ -42,3 +45,12 @@ by Martin Fowler, with Dave Rice, Matthew Foemmel, Edward Hieatt, Robert Mee, an
 ** Migrattions **
 
 ###   Definições básicas e vantagens
+
+# Referências 
+
+ - https://martinfowler.com/eaaCatalog/unitOfWork.html
+ - Para um estudo completo : Patterns of Enterprise Application Architecture
+by Martin Fowler, with Dave Rice, Matthew Foemmel, Edward Hieatt, Robert Mee, and Randy Stafford
+ - http://www.macoratti.net/15/07/net_amap1.htm
+ - https://automapper.org
+ 
