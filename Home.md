@@ -5,7 +5,7 @@ Bem vindo a FazendaAPI wiki!
 
 -- Abaixo cito as definições básicas do padrões, Framework e tecnologias utilizadas como forma de fixação, aprendizado e documentação. 
 
-# -- Padrões, Framework e tecnologias utilizadas.  -- 
+#  Padrões, Framework e tecnologias utilizadas.   
 
 ## UnityOfWork, em tradução livre, Unidade de Trabalho
 
